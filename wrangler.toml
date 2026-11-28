@@ -1,0 +1,3 @@
+name = "iconvault"
+main = "worker/index.js"
+compatibility_date = "2025-11-28"
